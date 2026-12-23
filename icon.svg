@@ -11,14 +11,14 @@
   </defs>
   <rect width="256" height="256" rx="56" fill="url(#bg)"/>
   <!-- relógio grande -->
-  <circle cx="116" cy="118" r="96" fill="none" stroke="#FFFFFF" stroke-width="16"/>
+  <circle cx="112" cy="114" r="92" fill="none" stroke="#FFFFFF" stroke-width="16"/>
   <g stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" fill="none">
-    <path d="M116 118V56"/>
-    <path d="M116 118l40 -40"/>
+    <path d="M112 114V56"/>
+    <path d="M112 114l36 -36"/>
   </g>
-  <circle cx="116" cy="118" r="13" fill="#FFFFFF"/>
-  <!-- seta de crescimento, sobre a borda inferior direita -->
-  <path d="M70 214 L118 172 L146 194 L212 130" fill="none" stroke="#0B3FA8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
-  <path d="M70 214 L118 172 L146 194 L206 136" fill="none" stroke="url(#seta)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M170 128 L216 124 L212 170 Z" fill="url(#seta)" stroke="url(#seta)" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="112" cy="114" r="13" fill="#FFFFFF"/>
+  <!-- seta de crescimento maior -->
+  <path d="M42 222 L100 164 L136 194 L214 112" fill="none" stroke="#0B3FA8" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/>
+  <path d="M42 222 L100 164 L136 194 L204 122" fill="none" stroke="url(#seta)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M158 104 L222 98 L216 162 Z" fill="url(#seta)" stroke="url(#seta)" stroke-width="12" stroke-linejoin="round"/>
 </svg>
